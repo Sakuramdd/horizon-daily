@@ -33,11 +33,21 @@ jobs:
       - name: Prepare GitHub Actions config
         run: cp data/config.github.json data/config.json
 
+      - name: Prepare email subscribers
+        env:
+          EMAIL_SUBSCRIBERS: ${{ secrets.EMAIL_SUBSCRIBERS }}
+        run: |
+          if [ -n "$EMAIL_SUBSCRIBERS" ]; then
+            printf '%s\n' "$EMAIL_SUBSCRIBERS" > data/subscribers.json
+          fi
+
       - name: Run Horizon
         env:
           # Map secrets to environment variables expected by config.json
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
         run: uv run horizon --hours 24
 
       - name: Set current date as environment variable

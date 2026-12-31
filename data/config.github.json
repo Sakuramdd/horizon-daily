@@ -160,13 +160,15 @@
     "default_group_limit": 3
   },
   "email": {
-    "enabled": false,
+    "enabled": true,
     "smtp_server": "smtp.qq.com",
     "smtp_port": 465,
-    "imap_enabled": true,
+    "smtp_username": null,
+    "imap_enabled": false,
     "imap_server": "imap.qq.com",
     "imap_port": 993,
-    "email_address": "xxx@qq.com",
+    "email_address": "${EMAIL_ADDRESS}",
+    "password_env": "EMAIL_PASSWORD",
     "sender_name": "Horizon Daily",
     "subscribe_keyword": "SUBSCRIBE",
     "unsubscribe_keyword": "UNSUBSCRIBE"
