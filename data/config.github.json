@@ -129,7 +129,7 @@
       "fetch_comments": 5
     },
     "google_news": {
-      "enabled": true,
+      "enabled": false,
       "query": "国际局势 OR 地缘政治",
       "language": "zh",
       "country": "CN",
