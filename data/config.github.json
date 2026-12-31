@@ -71,8 +71,15 @@
         "profile": "world-affairs"
       },
       {
-        "name": "联合国新闻（中文）",
-        "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml",
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "enabled": true,
+        "category": "world",
+        "profile": "world-affairs"
+      },
+      {
+        "name": "中国新闻网·国际",
+        "url": "https://www.chinanews.com.cn/rss/world.xml",
         "enabled": true,
         "category": "world",
         "profile": "world-affairs"
@@ -95,7 +102,7 @@
       }
     ],
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         {
           "subreddit": "MachineLearning",
@@ -141,7 +148,7 @@
       "tech": {
         "name": "科技 / AI",
         "limit": 12,
-        "categories": ["tech", "ai-tools", "llm-inference", "github-trending", "ai-ml"]
+        "categories": ["tech", "ai-tools", "llm-inference", "github-trending"]
       },
       "world": {
         "name": "国际形势",
